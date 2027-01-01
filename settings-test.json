@@ -314,7 +314,13 @@
       "on": true,
       "mode": "ddmm",
       "stay": 0,
-      "days": false
+      "days": false,
+      "view": {
+        "on": true,
+        "same": true,
+        "mode": "pin",
+        "stay": 0
+      }
     },
     "gsheet": {
       "on": true,
