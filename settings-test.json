@@ -317,8 +317,8 @@
       "days": false,
       "view": {
         "on": true,
-        "same": true,
-        "mode": "pin",
+        "same": false,
+        "mode": "mmdd",
         "stay": 0
       }
     },
